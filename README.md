@@ -413,8 +413,9 @@ clinical-it-support-portfolio/
 ---
 
 **Last Updated:** August 2026  
-**Maintained By:** [Your Name]  
-**Contact:** [Your Email / LinkedIn]
+**Maintained By:** Sonya Smith  
+**Contact:** supposedgrace777@gmail.com
+www.linkedin.com/in/sonya-smith-0761561b5
 
 ---
 
